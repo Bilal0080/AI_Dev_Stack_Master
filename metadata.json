@@ -1,0 +1,5 @@
+{
+  "name": "AI DevStack Master",
+  "description": "A comprehensive interactive guide and toolkit for setting up a professional AI engineering environment on Windows/Linux, featuring WSL, Claude CLI, and live Gemini API integration.",
+  "requestFramePermissions": []
+}
